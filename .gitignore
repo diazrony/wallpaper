@@ -1,0 +1,19 @@
+# IDEs y editores
+.idea/
+.vscode/
+*.swp
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+._*
+
+# Linux
+.directory
+.Trash-*
